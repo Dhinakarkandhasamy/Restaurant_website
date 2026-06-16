@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bella Vista Restaurant — Experience fine dining with handcrafted dishes, fresh ingredients, and an unforgettable atmosphere in the heart of New York City." />
+  <meta name="keywords" content="fine dining, Italian restaurant, New York restaurant, Bella Vista, reservations, Chef Marco Rossi" />
+  <title>Bella Vista Restaurant — Fine Dining in New York City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════ NAVIGATION ══════════════ -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">BV</span>
+        <span class="logo-text">Bella Vista</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#chef">Our Chef</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#reservation" class="nav-cta">Reserve a Table</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&q=80" alt="Elegant restaurant interior with candlelit tables" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badges">
+        <span class="badge badge-hours">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Open Today · 11 AM – 10 PM
+        </span>
+        <span class="badge badge-rating">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          4.9 / 5 — 15,000+ Guests
+        </span>
+      </div>
+      <h1 class="hero-headline">
+        Experience Fine Dining<br />
+        <em>at Bella Vista</em>
+      </h1>
+      <p class="hero-sub">Handcrafted dishes, the finest ingredients, and an unforgettable atmosphere — in the heart of New York City.</p>
+      <div class="hero-actions">
+        <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+        <a href="#menu" class="btn btn-ghost">View Our Menu</a>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll" aria-label="Scroll to content">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </a>
+  </section>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images fade-in">
+          <div class="about-img-primary">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Bella Vista restaurant elegant interior" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Beautifully plated signature dish" />
+            <div class="about-stamp">
+              <span class="stamp-num">15</span>
+              <span class="stamp-label">Years of<br/>Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-copy fade-in">
+          <p class="eyebrow">Our Story</p>
+          <h2>Where Tradition Meets Culinary <em>Artistry</em></h2>
+          <p class="about-lead">Bella Vista Restaurant combines traditional flavors with modern culinary excellence. For over 15 years, we have been serving exceptional dishes made from the finest ingredients in a warm and welcoming atmosphere.</p>
+          <p>Every plate that leaves our kitchen carries the philosophy that great food begins with great relationships — with local farmers, artisan producers, and with our guests. We source seasonally, cook with intention, and present with pride.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/><path d="M12 8v4l3 3"/></svg>
+              <span>Seasonal Menus</span>
+            </div>
+            <div class="pillar">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span>Crafted with Love</span>
+            </div>
+            <div class="pillar">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+              <span>Award-Winning</span>
+            </div>
+          </div>
+          <a href="#reservation" class="btn btn-primary">Book Your Experience</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ STATISTICS ══════════════ -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" data-target="15000" data-suffix="+">
+          <span class="stat-num" data-counter>0</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-item" data-target="15" data-suffix="+">
+          <span class="stat-num" data-counter>0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item" data-target="50" data-suffix="+">
+          <span class="stat-num" data-counter>0</span>
+          <span class="stat-label">Signature Dishes</span>
+        </div>
+        <div class="stat-item" data-target="4.9" data-suffix="/5" data-decimal>
+          <span class="stat-num" data-counter>0</span>
+          <span class="stat-label">Average Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ MENU ══════════════ -->
+  <section class="menu-section section-pad" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">Curated Selection</p>
+        <h2>Our Featured <em>Menu</em></h2>
+        <p class="section-sub">A rotating selection of dishes crafted from the finest seasonal ingredients.</p>
+      </div>
+      <div class="menu-tabs fade-in">
+        <button class="tab-btn active" data-tab="starters">Starters</button>
+        <button class="tab-btn" data-tab="mains">Main Courses</button>
+        <button class="tab-btn" data-tab="desserts">Desserts</button>
+      </div>
+
+      <!-- Starters -->
+      <div class="menu-panel active" id="tab-starters">
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-card-img">
+             <img 
+              src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" 
+              alt="Garlic Bread" 
+              loading="lazy" 
+/>
+              <span class="menu-badge">Starter</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Garlic Bread</h3>
+                <span class="menu-price">$8</span>
+              </div>
+              <p>Rustic sourdough, roasted garlic butter, fresh herbs, and a light parmesan crust. A timeless opening act.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=600&q=80" alt="Caesar Salad" loading="lazy" />
+              <span class="menu-badge">Starter</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Caesar Salad</h3>
+                <span class="menu-price">$12</span>
+              </div>
+              <p>Crisp romaine, house-made Caesar dressing, shaved Grana Padano, and house-baked croutons.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=600&q=80" alt="Bruschetta" loading="lazy" />
+              <span class="menu-badge">Starter</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Bruschetta</h3>
+                <span class="menu-price">$10</span>
+              </div>
+              <p>Heirloom tomatoes, fresh basil, aged balsamic, and cold-pressed extra-virgin olive oil on grilled ciabatta.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Main Courses -->
+      <div class="menu-panel" id="tab-mains">
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" alt="Grilled Salmon" loading="lazy" />
+              <span class="menu-badge">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Grilled Salmon</h3>
+                <span class="menu-price">$28</span>
+              </div>
+              <p>Atlantic salmon fillet, lemon-caper beurre blanc, seasonal vegetables, and saffron risotto.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Ribeye Steak" loading="lazy" />
+              <span class="menu-badge">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Ribeye Steak</h3>
+                <span class="menu-price">$35</span>
+              </div>
+              <p>USDA Prime dry-aged ribeye, truffle compound butter, roasted bone marrow, and hand-cut frites.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img">
+             <img 
+  src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80" 
+  alt="Chicken Alfredo Pasta" 
+  loading="lazy" 
+/>
+              <span class="menu-badge">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Chicken Alfredo</h3>
+                <span class="menu-price">$24</span>
+              </div>
+              <p>House-made fettuccine, free-range chicken, aged Parmigiano Reggiano cream sauce, and fresh truffle.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-panel" id="tab-desserts">
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600&q=80" alt="Chocolate Lava Cake" loading="lazy" />
+              <span class="menu-badge">Dessert</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Chocolate Lava Cake</h3>
+                <span class="menu-price">$10</span>
+              </div>
+              <p>Warm Valrhona dark chocolate fondant, vanilla bean gelato, gold dust, and raspberry coulis.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80" alt="Tiramisu" loading="lazy" />
+              <span class="menu-badge">Dessert</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Tiramisu</h3>
+                <span class="menu-price">$9</span>
+              </div>
+              <p>Classic recipe with espresso-soaked ladyfingers, mascarpone cream, and a generous dusting of Amedei cocoa.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600&q=80" alt="Cheesecake" loading="lazy" />
+              <span class="menu-badge">Dessert</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>New York Cheesecake</h3>
+                <span class="menu-price">$8</span>
+              </div>
+              <p>Velvety cream cheese filling on a buttered graham crust, with seasonal berry compote and mint.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="menu-footer fade-in">
+        <p>Menu changes seasonally. Please inform your server of any dietary requirements or allergies.</p>
+        <a href="#reservation" class="btn btn-primary">Reserve Your Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CHEF ══════════════ -->
+  <section class="chef-section section-pad" id="chef">
+    <div class="container">
+      <div class="chef-grid">
+        <div class="chef-image fade-in">
+          <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=700&q=80" alt="Chef Marco Rossi in the kitchen" />
+          <div class="chef-accent-block"></div>
+        </div>
+        <div class="chef-copy fade-in">
+          <p class="eyebrow">The Maestro</p>
+          <h2>Chef Marco <em>Rossi</em></h2>
+          <p class="chef-title">Executive Chef & Co-Founder · 20+ Years</p>
+          <p>Award-winning Chef Marco Rossi trained under Michelin-starred mentors in Florence and Milan before bringing his craft to New York. Specializing in Italian and international cuisine, his philosophy is simple: honor the ingredient, master the technique, and leave room for soul.</p>
+          <p>His signature tasting menus have earned Bella Vista recognition in the New York Times, Eater NY, and Food & Wine magazine. Every evening, Chef Rossi personally oversees service to ensure every plate tells a story.</p>
+          <div class="chef-accolades">
+            <div class="accolade">
+              <span class="accolade-icon">🏆</span>
+              <span>James Beard Nominee, 2022</span>
+            </div>
+            <div class="accolade">
+              <span class="accolade-icon">⭐</span>
+              <span>Michelin Bib Gourmand, 2023–2024</span>
+            </div>
+            <div class="accolade">
+              <span class="accolade-icon">📰</span>
+              <span>Featured in Food & Wine Magazine</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ GALLERY ══════════════ -->
+  <section class="gallery-section section-pad" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">A Glimpse Inside</p>
+        <h2>The Bella Vista <em>Experience</em></h2>
+      </div>
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item gallery-large">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="Restaurant interior with warm lighting" loading="lazy" />
+          <div class="gallery-overlay"><span>Restaurant Interior</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=80" alt="Elegant dining table setup" loading="lazy" />
+          <div class="gallery-overlay"><span>Fine Dining Setup</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Signature dish presentation" loading="lazy" />
+          <div class="gallery-overlay"><span>Signature Dishes</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=600&q=80" alt="Chef cooking in kitchen" loading="lazy" />
+          <div class="gallery-overlay"><span>Chef at Work</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=600&q=80" alt="Dessert presentation" loading="lazy" />
+          <div class="gallery-overlay"><span>Dessert Artistry</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?w=600&q=80" alt="Outdoor terrace dining" loading="lazy" />
+          <div class="gallery-overlay"><span>Outdoor Terrace</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=600&q=80" alt="Candlelit dining atmosphere" loading="lazy" />
+          <div class="gallery-overlay"><span>Evening Ambiance</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1529543544282-ea669407fca3?w=600&q=80" alt="Happy guests celebrating" loading="lazy" />
+          <div class="gallery-overlay"><span>Celebrations</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ TESTIMONIALS ══════════════ -->
+  <section class="testimonials-section section-pad" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">What Our Guests Say</p>
+        <h2>Stories from the <em>Table</em></h2>
+      </div>
+      <div class="testimonials-grid fade-in">
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"Amazing food and outstanding service. Every dish was a work of art, and the staff made us feel completely at home. Highly recommended."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">ST</div>
+            <div>
+              <strong>Sarah Thompson</strong>
+              <span>New York, NY</span>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card testimonial-featured">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"The atmosphere is simply perfect for family dinners and special celebrations. We've been coming here for five years and it never disappoints."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">MB</div>
+            <div>
+              <strong>Michael Brown</strong>
+              <span>Brooklyn, NY</span>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"One of the best dining experiences we've ever had. Chef Rossi came to greet us personally — that kind of hospitality is rare and unforgettable."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">EC</div>
+            <div>
+              <strong>Emily Carter</strong>
+              <span>Manhattan, NY</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ RESERVATION ══════════════ -->
+  <section class="reservation-section section-pad" id="reservation">
+    <div class="reservation-bg">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1600&q=80" alt="Beautifully set dining table" />
+      <div class="reservation-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="reservation-inner fade-in">
+        <div class="reservation-copy">
+          <p class="eyebrow eyebrow-light">Book Your Evening</p>
+          <h2>Reserve a <em>Table</em></h2>
+          <p>Join us for an evening you won't forget. We recommend reserving at least 48 hours in advance, especially for weekends and private events.</p>
+          <div class="reservation-hours">
+            <div class="rh-row"><span>Mon – Thu</span><span>11:00 AM – 10:00 PM</span></div>
+            <div class="rh-row"><span>Fri – Sat</span><span>11:00 AM – 11:30 PM</span></div>
+            <div class="rh-row"><span>Sunday</span><span>12:00 PM – 9:00 PM</span></div>
+          </div>
+        </div>
+        <div class="reservation-form-wrap">
+          <form class="reservation-form" id="reservation-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-name">Full Name</label>
+                <input type="text" id="res-name" name="fullName" placeholder="Jane Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="res-email">Email Address</label>
+                <input type="email" id="res-email" name="email" placeholder="jane@example.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-phone">Phone Number</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="+1 (555) 000-0000" required />
+              </div>
+              <div class="form-group">
+                <label for="res-guests">Number of Guests</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6 Guests</option>
+                  <option>7–10 Guests</option>
+                  <option>Large Party (10+)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-date">Preferred Date</label>
+                <input type="date" id="res-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="res-time">Preferred Time</label>
+                <select id="res-time" name="time" required>
+                  <option value="" disabled selected>Select time</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>2:00 PM</option>
+                  <option>5:00 PM</option>
+                  <option>6:00 PM</option>
+                  <option>7:00 PM</option>
+                  <option>8:00 PM</option>
+                  <option>9:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group form-group-full">
+              <label for="res-requests">Special Requests</label>
+              <textarea id="res-requests" name="requests" rows="3" placeholder="Allergies, dietary requirements, celebrations, seating preferences…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Reserve My Table</button>
+          </form>
+          <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+            <h3>Reservation Received!</h3>
+            <p>Thank you. Your reservation request has been received. We'll confirm by email within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="contact-section section-pad" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">Find Us</p>
+        <h2>Get in <em>Touch</em></h2>
+      </div>
+      <div class="contact-grid fade-in">
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.53a2 2 0 0 1 1.99-2.17h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.74-1.74a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+15554567890">+1 (555) 456-7890</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:reservations@bellavistarestaurant.com">reservations@bellavistarestaurant.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Address</h4>
+              <address>125 Downtown Avenue,<br />New York, NY 10001</address>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon–Thu: 11 AM – 10 PM<br />Fri–Sat: 11 AM – 11:30 PM<br />Sun: 12 PM – 9 PM</p>
+            </div>
+          </div>
+          <a href="#reservation" class="btn btn-primary contact-reserve-btn">Make a Reservation</a>
+        </div>
+        <div class="contact-map">
+          <iframe
+            title="Bella Vista Restaurant location map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617534876886!2d-73.98823768459418!3d40.74881797932842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9aeb1c6b5%3A0x35b1cfbc89a6097f!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1637000000000!5m2!1sen!2sus"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FAQ ══════════════ -->
+  <section class="faq-section section-pad" id="faq">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">Questions</p>
+        <h2>Frequently Asked <em>Questions</em></h2>
+      </div>
+      <div class="faq-list fade-in">
+        <details class="faq-item">
+          <summary>Do I need a reservation?</summary>
+          <div class="faq-body">Walk-ins are always welcome, but reservations are strongly recommended, especially on Friday and Saturday evenings. For parties of 6 or more, a reservation is required.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you offer vegetarian or vegan options?</summary>
+          <div class="faq-body">Yes — we offer a wide variety of vegetarian and vegan dishes, and our kitchen can accommodate most dietary requirements with advance notice. Please let us know when booking.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you host private events and celebrations?</summary>
+          <div class="faq-body">Absolutely. Bella Vista offers full private dining room hire for corporate dinners, birthdays, anniversaries, and rehearsal dinners. Contact us at reservations@bellavistarestaurant.com to discuss your event.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Is there a dress code?</summary>
+          <div class="faq-body">We welcome smart casual attire. For our Chef's Table and private dining experiences, we kindly ask guests to dress in business casual or above.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you have parking available?</summary>
+          <div class="faq-body">Valet parking is available Thursday through Saturday evenings. There are also several public parking garages within a two-block radius of the restaurant.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo footer-logo">
+              <span class="logo-mark">BV</span>
+              <span class="logo-text">Bella Vista</span>
+            </a>
+            <p>Fine dining in the heart of New York City. Traditional flavors, modern excellence.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook" class="social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="#" aria-label="Instagram" class="social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" aria-label="TikTok" class="social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.43z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#reservation">Reservations</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h5>Experience</h5>
+            <ul>
+              <li><a href="#chef">Meet the Chef</a></li>
+              <li><a href="#testimonials">Guest Reviews</a></li>
+              <li><a href="#faq">FAQs</a></li>
+              <li><a href="#">Private Dining</a></li>
+              <li><a href="#">Gift Cards</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h5>Visit Us</h5>
+            <p>125 Downtown Avenue<br />New York, NY 10001</p>
+            <p><a href="tel:+15554567890">+1 (555) 456-7890</a></p>
+            <p><a href="mailto:reservations@bellavistarestaurant.com">reservations@<br/>bellavistarestaurant.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Bella Vista Restaurant. All Rights Reserved.</p>
+        <p class="footer-demo">Demo project created for portfolio purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
